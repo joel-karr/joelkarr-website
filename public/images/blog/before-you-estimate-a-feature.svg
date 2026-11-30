@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#e4e6dd" stroke-width="1"/></pattern></defs>
+<path fill="#f1f3ea" d="M0 0h1600v900H0z"/><path fill="url(#grid)" d="M0 0h1600v900H0z"/>
+<g font-family="system-ui, sans-serif" fill="#172d27">
+<text x="168" y="195" font-size="24" font-weight="700" letter-spacing="5">THE CHECKOUT ESTIMATE</text>
+<path d="M168 230h1264" stroke="#9aab96" stroke-width="2"/>
+<rect x="168" y="312" width="610" height="396" rx="24" fill="#fbfcf7" stroke="#bcc8b6" stroke-width="2"/>
+<rect x="822" y="312" width="610" height="396" rx="24" fill="#20382f"/>
+<text x="224" y="404" font-size="30" font-weight="650">One combined checkout</text>
+<text x="878" y="404" font-size="30" font-weight="650" fill="#eff5ea">Five separate checkouts</text>
+<text x="216" y="555" font-size="106" font-weight="700" letter-spacing="-5">$0.30</text>
+<text x="870" y="555" font-size="106" font-weight="700" letter-spacing="-5" fill="#f4ce84">$1.50</text>
+<text x="224" y="635" font-size="27" fill="#52655a">1 payment × 30¢ fixed fee</text>
+<text x="878" y="635" font-size="27" fill="#ccdbd0">5 payments × 30¢ fixed fee</text>
+</g></svg>
